@@ -1,3 +1,7 @@
+> **Archivio.** Dal 1/12/2026 i dati del Transparency Monitor stanno nella cartella `data/` del repository unico
+> https://github.com/mxmap-it/transparency-monitor (codice, metodo e dati insieme). Questo repository resta in sola
+> lettura come archivio del pilota.
+
 # Transparency Monitor — open data
 
 Feed open data dell**Osservatorio della Pubblicità a valore legale (PVL) e delle sezioni «Amministrazione
