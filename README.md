@@ -16,6 +16,8 @@ versionato: ogni run cita la versione del metodo e il commit del codice).
 - `series/` — serie storiche longitudinali per ente e per CIG, ricostruibili dai run.
 - `changes/` — registro dei cambiamenti: diff di ogni run rispetto al precedente.
 - `LATEST` — run_id dell ultimo run pubblicato (puntatore, mai una copia).
+- [`indicepa-expand.md`](indicepa-expand.md) — enti fuori IndicePA che dovrebbero esserci, e perché: dati in
+  `runs/indicepa-expand-extension-2026-11/` e istruzioni di riproduzione.
 
 ## Licenza
 
